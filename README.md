@@ -10,11 +10,11 @@ AirHealth is a machine learning-powered web application that analyzes air qualit
 
 ### 2. Manual Prediction
 
-![AirHealth Manual Prediction](screenshots/manual-prediction.png)
+![AirHealth Manual Prediction](screenshots/manual_prediction.png)
 
 ### 3. City Comparison
 
-![AirHealth City Comparison](screenshots/city-comparison.png)
+![AirHealth City Comparison](screenshots/city_comparison.png)
 
 ## 🚀 Features
 
