@@ -1,0 +1,6 @@
+City,AQI (proxy),Predicted Health Class,Dominant Pollutant
+Delhi,121.7,0.0,O3
+Mumbai,31.12,1.0,O3
+London,4.85,0.0,O3
+Beijing,181.02,2.0,O3
+Los Angeles,10.39,0.0,O3
